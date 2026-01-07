@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "shopassistantbot",
+  "private_key_id": "538512c8bb40c1e141ae4f32fe397afe22000493",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDLEAvcY2PccvVk\nIdsJi6ng5IktNPYCN6d6V7yx/21NWCLzWHyFo8CoL+32V4kyLHK4dU4w9u0mj5d5\ngyp8yaQPMoRCpkZvC09b1l39UkFw441h+BMNLgfg4VtI+jrv6s47/9qJ57FzsQ0P\nc2GyB14GPwAygjR/5VJad3EVd6mJ+Y7MVr7U4GCDykk3O0DOXNYsT6CjwKg405eV\nv/UorWCe+xnKbm+Wh6+hJJDc/sKuEyl+dzmAiF09e7WV60Fh2CrPbdgk7VGE8D1G\njGxeoOuWj5KwgumC1YfmbW8CQcBqLtBSTX4ZOV8UY/2Hfieoy6XCpUM9M/ctM7Lm\ndDAWvVaZAgMBAAECggEAMoUmfklYAfOz65qktSZDOImDO3UOs5SHHWAQuTQ0TGbe\nIy7jpBgOiYmLKZuzrYDzdcLxlisI62wUIo4olu1P3NwTncVihqQItW+K6Mh7MYvb\nlAE1NDU8jo1iubBP03rWnoTUKTU0p/Tnq+1n4/QDR4iLEwXj6+Hw8EMBJncj/ghg\nFuXdNJiI4HknEhYu9EXWKLUYsLoz4oEx915ggheV0Y3GDHi7Y6saxN2oU/SC64F4\nZzG4Q3SvB13jUme3Twyu1ARbI/8zN2GZl4VAdEFmT2K9PFByK9JrKrG5F2t3DV3y\nYHiR9b/mvoiSUmm+JO9WfvQEIsXaanjY1VtjoxHfJQKBgQDugGrqJHGYtjr0m5Hb\ne8M224A3D+eTjZN/I5308/UkY5qqdYoz2K9YfNpkDYUWiWRUkbzfoq6123f+nt5h\nxe1b4UOx7lx3LjEsTKhaTdlGPA81ZbbbaDipq/pRIbydlAf44n5o+gu8ycGg2Cva\no18XE8sbufJWbgMz5GHfLxaYYwKBgQDZ9gH3ma++GY0Dkq1J9wFlr39FD3oc/rLI\nILwm+rQ/qw/ti7TFto1c13GctyhMMi3uLT196aRrvC9aEzd9W5NrjLEYJ81EDusj\nfEGdowjDeIk9w6qGxn6tATzv2yRFYXbPK++Dbg+PMVHZ4eyBIwswxcRkSyBi9Z6h\nvB8Ur3tf0wKBgAXYM8aFGhuJ66vu3AYq5D/F5UB0LVKaV5D4CHjmOY2ouzOOKdLX\nboSWmqt1AVvqBgFkiOJaFDn0pN4ieoSe2xAzVvtXQgDRqvbQ8hc0bSyhcCX41iBO\nT4Uo57txPjQGWqOouTxNVFhOAWa1pW14L25bV9DYH64qh/2PjS5w8vbNAoGAOEnl\nFimVjlWQ6lRN9mUY8kbRamdl1OkeCLsTfEmQlUS7N1C2Hb1YYpqtF5jhilQHMpRy\nZfsZ4EzYOb3uvawRtVu/PIrC4wmrRh3H4EsDb1/Iqa/HcUj/2/QO5a7Ffjl+cmBZ\nWarpz8Qf7FIBPxRqxmy8nF4efhAKqKApsrDi/ssCgYEAhnk/mhdNP/qwDMOvEXKz\nH5pfHlXJKvczz8yZ9swZeqSmgxESRAAUTz0mJjT74rgxKfyElP86inqDNgBeGAd8\nSxL4vvfhbC5ylLK8Almp5S2J+goZhH5qy5fhIKGtykTCtR3EFvLJXFtgQmzJcxLe\neA4LYWhAwYA9Sjg+X+4n75E=\n-----END PRIVATE KEY-----\n",
+  "client_email": "shopassistant@shopassistantbot.iam.gserviceaccount.com",
+  "client_id": "101117669571231414848",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/shopassistant%40shopassistantbot.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
